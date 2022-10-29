@@ -1,1 +1,1 @@
-[Home](https://github.com/efibs/mc-lasertag-mod/wiki) | [Read Me](https://github.com/efibs/mc-lasertag-mod#readme) | [Releases](https://github.com/efibs/mc-lasertag-mod/releases) | [Source](https://github.com/efibs/mc-lasertag-mod)
+[Home](https://github.com/efibs/mc-lasertag-mod/wiki) | [Read Me](https://github.com/efibs/mc-lasertag-mod/blob/main/README.md) | [Releases](https://github.com/efibs/mc-lasertag-mod/releases) | [Source](https://github.com/efibs/mc-lasertag-mod)
