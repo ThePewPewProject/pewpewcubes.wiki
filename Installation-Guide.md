@@ -12,6 +12,6 @@
     2. Start your game
 
 # Recommended
-4. Download the 1.19.2 versions of [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium/files), [Lithium](https://www.curseforge.com/minecraft/mc-mods/lithium/files?version=1.19.2) and [Phosphor](https://www.curseforge.com/minecraft/mc-mods/phosphor/files?version=1.19.2). These mods will improve the overall performance of your game.
+4. Download the 1.19.2 versions of [Sodium](https://modrinth.com/mod/sodium/versions?g=1.19.2), [Lithium](https://modrinth.com/mod/lithium/versions?g=1.19.2) and [Phosphor](https://modrinth.com/mod/phosphor/versions?g=1.19.2). These mods will improve the overall performance of your game.
     1. Put those jars in the %AppData%\\.minecraft\mods folder
     2. Restart your game
