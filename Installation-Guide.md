@@ -13,5 +13,6 @@
 
 # Recommended
 4. Download the 1.19.2 versions of [Sodium](https://modrinth.com/mod/sodium/versions?g=1.19.2), [Lithium](https://modrinth.com/mod/lithium/versions?g=1.19.2) and [Phosphor](https://modrinth.com/mod/phosphor/versions?g=1.19.2). These mods will improve the overall performance of your game.
+5. If you choose to use Sodium, you will also have to install [Indium](https://modrinth.com/mod/indium/versions?l=fabric&g=1.19.2) in order to fix rendering issues.
     1. Put those jars in the %AppData%\\.minecraft\mods folder
     2. Restart your game
