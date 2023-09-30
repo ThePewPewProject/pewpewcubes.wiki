@@ -1,4 +1,13 @@
 *_Windows directories are being used in this guide_
+# Requirements
+1. You will need to have a Java Runtime installed
+    1. You can check if java is installed by typing the following command into a console. You can open a console by pressing the Windows key + R. Then you enter "cmd" into the window that opened and click "Ok". If you get an error when executing that command, you do not have java installed.
+    ```console
+    java --version
+    ```
+    2. If you need to install java, go [here](https://adoptium.net/de/temurin/releases/) and download the Java Runtime Environment (JRE) for Java Version 17
+    3. Execute the installer
+
 # Required
 1. Download the newest version of the [Fabric Loader Installer](https://fabricmc.net/use/installer/).
     1. If your Minecraft Launcher is running, close it
