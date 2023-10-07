@@ -1,5 +1,5 @@
 *_Windows directories are being used in this guide_
-# Requirements
+# Before you start
 1. You will need to have a Java Runtime installed
     1. You can check if java is installed by typing the following command into a console. You can open a console by pressing the Windows key + R. Then you enter "cmd" into the window that opened and click "Ok". If you get an error when executing that command, you do not have java installed.
     ```console
