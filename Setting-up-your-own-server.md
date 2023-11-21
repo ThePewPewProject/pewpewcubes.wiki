@@ -1,0 +1,1 @@
+**Make sure to give the server at least 2GB of max heap size!**
