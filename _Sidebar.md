@@ -2,5 +2,6 @@
   * [Installation guide](https://github.com/efibs/mc-lasertag-mod/wiki/Installation-Guide)
   * [How to play](https://github.com/efibs/mc-lasertag-mod/wiki/How-to-play)
   * [The Rules](https://github.com/efibs/mc-lasertag-mod/wiki/The-Rules)
+  * [Set up our own server](https://github.com/efibs/mc-lasertag-mod/wiki/Setting-up-your-own-server)
   * [Advanced playing](https://github.com/efibs/mc-lasertag-mod/wiki/Advanced-playing)
     * [The Settings](https://github.com/efibs/mc-lasertag-mod/wiki/Settings)
