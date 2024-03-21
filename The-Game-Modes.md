@@ -1,7 +1,7 @@
-# Elimination
+# [Elimination](https://github.com/ThePewPewProject/pewpewcubes/wiki/Elimination)
 
-# Capture The Flag
+# [Capture The Flag](https://github.com/ThePewPewProject/pewpewcubes/wiki/Capture-The-Flag)
 
-# Musical Chairs
+# [Musical Chairs](https://github.com/ThePewPewProject/pewpewcubes/wiki/Musical-Chairs)
 
-# Point Hunter
+# [Point Hunter](https://github.com/ThePewPewProject/pewpewcubes/wiki/Point-Hunter)
