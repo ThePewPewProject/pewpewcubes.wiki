@@ -7,4 +7,4 @@
     * [Musical Chairs](https://github.com/ThePewPewProject/pewpewcubes/wiki/Musical-Chairs)
     * [Point Hunter](https://github.com/ThePewPewProject/pewpewcubes/wiki/Point-Hunter)
   * [Advanced playing](https://github.com/efibs/mc-lasertag-mod/wiki/Advanced-playing)
-    * [The Settings](https://github.com/efibs/mc-lasertag-mod/wiki/Settings)
+  * [The Settings](https://github.com/efibs/mc-lasertag-mod/wiki/Settings)
