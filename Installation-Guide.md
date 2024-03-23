@@ -6,7 +6,7 @@
     java --version
     ```
 
-    2. If you need to install java, go [here](https://adoptium.net/temurin/releases/?version=17) and download the Java Runtime Environment (JRE) for Java Version 17
+    2. If you need to install java, go [here](https://adoptium.net/temurin/releases/?version=17&package=jre) and download the Java Runtime Environment (JRE) for Java Version 17
     3. Execute the installer
 
 # Required
