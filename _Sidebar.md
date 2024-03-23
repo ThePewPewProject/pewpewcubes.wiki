@@ -8,3 +8,4 @@
     * [Point Hunter](https://github.com/ThePewPewProject/pewpewcubes/wiki/Point-Hunter)
   * [Advanced playing](https://github.com/ThePewPewProject/pewpewcubes/wiki/Advanced-playing)
   * [The Settings](https://github.com/ThePewPewProject/pewpewcubes/wiki/Settings)
+  * [The Commands](https://github.com/ThePewPewProject/pewpewcubes/wiki/Commands)
